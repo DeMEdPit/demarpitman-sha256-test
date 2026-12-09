@@ -193,8 +193,9 @@ pub fn site_files_styled(
     }
     files.push((".nojekyll".into(), String::new()));
     if !preview {
-        let host = d.site.url.trim_start_matches("https://").to_string();
-        files.push(("CNAME".into(), format!("{host}\n")));
+        if let Some(domain) = custom_domain(&d.site.url) {
+            files.push(("CNAME".into(), format!("{domain}\n")));
+        }
     }
     for (n, t) in LICENSES {
         files.push((format!("licenses/{n}"), t.to_string()));
@@ -406,6 +407,20 @@ pub struct Package {
 pub(crate) fn readme(url: &str) -> String {
     let name = url.trim_start_matches("https://");
     README.replace("{NAME}", name).replace("{URL}", url)
+}
+
+/// The custom domain GitHub Pages is to serve the site under, written to
+/// `docs/CNAME`: the site's address (`site.url`) when it is a bare domain of
+/// its own, and nothing otherwise. An address with a path (a project page) or
+/// on github.io has no custom domain, and a `CNAME` holding one would be
+/// invalid (found in T3 of the SHA-256 plan, decision 0071). For the real
+/// site it is exactly the domain it always was.
+pub(crate) fn custom_domain(url: &str) -> Option<&str> {
+    let host = url.strip_prefix("https://")?.trim_end_matches('/');
+    let lower = host.to_ascii_lowercase();
+    let bare = !host.is_empty() && !host.contains(['/', '?', '#', ':', '@']);
+    let github = lower == "github.io" || lower.ends_with(".github.io");
+    (bare && !github).then_some(host)
 }
 
 const README: &str = "# {NAME}

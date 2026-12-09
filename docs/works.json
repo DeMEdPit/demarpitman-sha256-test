@@ -4,7 +4,7 @@
  "site": "https://demedpit.github.io/demarpitman-sha256-test",
  "source": "https://github.com/DeMEdPit/demarpitman-sha256-test",
  "lang": "en",
- "updated": "2026-12-07",
+ "updated": "2026-12-09",
  "fingerprints": "Each record's approval.sha256 is the SHA-256 of that record with its approval field removed, written as JSON with no spaces or line breaks and object keys sorted by their UTF-8 bytes. The rule and the build tool that applies it are in the source repository.",
  "sections": [
   {
@@ -642,13 +642,13 @@
     "zz-synthetic-concept"
    ],
    "links": [],
-   "summary": "A work that exists only in tests.",
+   "summary": "A work that exists only in tests, now in its second release.",
    "description": "Its description, also only in tests.",
    "lifecycle": "research",
    "approval": {
-    "release": 1,
-    "date": "2026-12-07",
-    "sha256": "da46db0f8fa861d186eb53ec1152ec5628a70ef0de96a9248f8f2cfdd7dc6260"
+    "release": 2,
+    "date": "2026-12-09",
+    "sha256": "d314c4a3792bd192d847d1ad557d54e7c2c45e8b9f98bff0ee0536ac3250e29b"
    }
   }
  ],
@@ -667,6 +667,22 @@
     "release": 1,
     "date": "2026-12-07",
     "sha256": "149cf4aad100c6425b738a64f5bf265619df864c6f9b718931ece37a545593e3"
+   }
+  },
+  {
+   "key": "event:zz-synthetic-work-released",
+   "id": "zz-synthetic-work-released",
+   "date": "2026-12",
+   "precision": "month",
+   "kind": "released",
+   "text": "Released, in tests.",
+   "evidence": [],
+   "work": "zz-synthetic-work",
+   "attested_by": "owner",
+   "approval": {
+    "release": 2,
+    "date": "2026-12-09",
+    "sha256": "412ebd7a1f871aa35d0b969e4010eb00902236266d884efd37c0f91bc1142bd5"
    }
   }
  ],
