@@ -243,7 +243,7 @@
     "zz-synthetic-concept"
    ],
    "links": [],
-   "summary": "A work that exists only in tests.",
+   "summary": "A work that exists only in tests, now in its second release.",
    "description": "Its description, also only in tests.",
    "lifecycle": "research"
   }
@@ -255,6 +255,16 @@
    "precision": "year",
    "kind": "started",
    "text": "Started, in tests.",
+   "evidence": [],
+   "work": "zz-synthetic-work",
+   "attested_by": "owner"
+  },
+  {
+   "id": "zz-synthetic-work-released",
+   "date": "2026-12",
+   "precision": "month",
+   "kind": "released",
+   "text": "Released, in tests.",
    "evidence": [],
    "work": "zz-synthetic-work",
    "attested_by": "owner"

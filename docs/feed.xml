@@ -5,8 +5,16 @@
 <id>https://demedpit.github.io/demarpitman-sha256-test/</id>
 <link rel="alternate" href="https://demedpit.github.io/demarpitman-sha256-test/"/>
 <link rel="self" href="https://demedpit.github.io/demarpitman-sha256-test/feed.xml"/>
-<updated>2026-12-07T00:00:00Z</updated>
+<updated>2026-12-09T00:00:00Z</updated>
 <author><name>Synthetic Person</name></author>
+<entry>
+<title>Synthetic Work: Released, in tests.</title>
+<id>https://demedpit.github.io/demarpitman-sha256-test/#e-zz-synthetic-work-released</id>
+<link rel="alternate" href="https://demedpit.github.io/demarpitman-sha256-test/w/zz-synthetic-work/"/>
+<updated>2026-12-01T00:00:00Z</updated>
+<category term="Synthetic Organisation"/>
+<content type="text">Released, in tests. (Dec 2026)</content>
+</entry>
 <entry>
 <title>Synthetic Work: Started, in tests.</title>
 <id>https://demedpit.github.io/demarpitman-sha256-test/#e-zz-synthetic-work-started</id>

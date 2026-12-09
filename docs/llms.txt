@@ -12,9 +12,10 @@ Source: https://github.com/DeMEdPit/demarpitman-sha256-test
 An organisation that exists only in tests.
 
 - Synthetic Work (Software, Research): https://demedpit.github.io/demarpitman-sha256-test/w/zz-synthetic-work/
-  A work that exists only in tests.
+  A work that exists only in tests, now in its second release.
   Its description, also only in tests.
   Concept: Synthetic concept
+  - Dec 2026: Released, in tests.
   - 2026: Started, in tests.
 
 ## How I build

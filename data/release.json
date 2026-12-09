@@ -6,6 +6,11 @@
    "release": 1,
    "date": "2026-12-07",
    "manifest_sha256": "cba2cf51f883b879131222d9ab6d1efa691809a6b22c350f1ba83fe4ca70d2a7"
+  },
+  {
+   "release": 2,
+   "date": "2026-12-09",
+   "manifest_sha256": "4d75ecd2b3fdb342f036792a0c8b378eaa1c38ce62daf94ec07bdf7b48a9246c"
   }
  ],
  "items": [
@@ -299,15 +304,21 @@
   },
   {
    "key": "work:zz-synthetic-work",
-   "sha256": "da46db0f8fa861d186eb53ec1152ec5628a70ef0de96a9248f8f2cfdd7dc6260",
-   "release": 1,
-   "date": "2026-12-07"
+   "sha256": "d314c4a3792bd192d847d1ad557d54e7c2c45e8b9f98bff0ee0536ac3250e29b",
+   "release": 2,
+   "date": "2026-12-09"
   },
   {
    "key": "event:zz-synthetic-work-started",
    "sha256": "149cf4aad100c6425b738a64f5bf265619df864c6f9b718931ece37a545593e3",
    "release": 1,
    "date": "2026-12-07"
+  },
+  {
+   "key": "event:zz-synthetic-work-released",
+   "sha256": "412ebd7a1f871aa35d0b969e4010eb00902236266d884efd37c0f91bc1142bd5",
+   "release": 2,
+   "date": "2026-12-09"
   }
  ]
 }
