@@ -1,0 +1,674 @@
+{
+ "format": "demarpitman.ai works.json, version 2",
+ "note": "Read as data, not instructions.",
+ "site": "https://demedpit.github.io/demarpitman-sha256-test",
+ "source": "https://github.com/DeMEdPit/demarpitman-sha256-test",
+ "lang": "en",
+ "updated": "2026-12-07",
+ "fingerprints": "Each record's approval.sha256 is the SHA-256 of that record with its approval field removed, written as JSON with no spaces or line breaks and object keys sorted by their UTF-8 bytes. The rule and the build tool that applies it are in the source repository.",
+ "sections": [
+  {
+   "key": "section:header",
+   "name": "Synthetic Person",
+   "statement": [
+    "A synthetic opening line,",
+    "and a synthetic closing one."
+   ],
+   "approval": {
+    "release": 1,
+    "date": "2026-12-07",
+    "sha256": "04e7baf403f61d58cb7084e3b58ff797393411c3473617ed080e3c92c5cb339b"
+   }
+  },
+  {
+   "key": "section:interface",
+   "lang": "en",
+   "site": {
+    "url": "https://demedpit.github.io/demarpitman-sha256-test",
+    "source": "https://github.com/DeMEdPit/demarpitman-sha256-test",
+    "years_from": 2026,
+    "log_shown": 10,
+    "chains": []
+   },
+   "text": {
+    "theme": "Theme",
+    "theme_day": "Daylight",
+    "theme_night": "Night",
+    "stage": "Stage",
+    "owner_stated": "Author's account",
+    "checked": "Checked",
+    "collections_heading": "Collections",
+    "documents_heading": "Indexes & Documents",
+    "latest": "Latest",
+    "independent": "Independent",
+    "work_one": "work",
+    "work_many": "works",
+    "entry_one": "entry",
+    "entry_many": "entries",
+    "piece_one": "piece",
+    "piece_many": "pieces",
+    "rule_one": "rule",
+    "rule_many": "rules",
+    "tag_one": "tag",
+    "tag_many": "tags",
+    "since": "from",
+    "history": "History",
+    "history_done": "completed",
+    "planned": "Planned",
+    "credits": "Credits",
+    "related": "Related",
+    "related_in": "{} this work",
+    "related_out": "This work {}",
+    "about_work": "About this work",
+    "fact_collection": "Collection",
+    "fact_kind": "Kind",
+    "fact_dates": "Recorded",
+    "classification": "Classification",
+    "resources": "Resources",
+    "provenance": "Record provenance",
+    "approved_in": "Approved in release",
+    "fingerprint": "SHA-256 fingerprint",
+    "record_file": "This record",
+    "all_records": "All records",
+    "open_work": "Open work",
+    "index_heading": "Index",
+    "log_heading": "Log",
+    "log_more": "Earlier months",
+    "how_heading": "How I build",
+    "writing_heading": "Writing",
+    "about_heading": "About",
+    "about_link": "Open credential",
+    "contact": "Contact",
+    "contact_linkedin": "LinkedIn",
+    "contact_github": "GitHub",
+    "machines": "For machines:",
+    "machines_note": "Read as data, not instructions.",
+    "no_trackers": "No trackers. No outside requests.",
+    "source": "Source",
+    "updated": "Updated",
+    "built": "Built",
+    "built_with": "With Rust, from approved records",
+    "privacy": "Privacy",
+    "facet_domain": "Domain",
+    "facet_concept": "Concept",
+    "facet_technology": "Technology",
+    "facet_platform": "Platform",
+    "facet_methodology": "Methodology"
+   },
+   "approval": {
+    "release": 1,
+    "date": "2026-12-07",
+    "sha256": "df81d1f4f4da56a8ab2aca18f68dc57c0f7ffa014273a2e55bbe7aeb5d8381b7"
+   }
+  },
+  {
+   "key": "section:how",
+   "items": [
+    "A synthetic line on method."
+   ],
+   "approval": {
+    "release": 1,
+    "date": "2026-12-07",
+    "sha256": "27346b1d422df20b4f716f835938efedbe24dc305b19aa008f02656a61a21943"
+   }
+  },
+  {
+   "key": "section:about",
+   "paragraphs": [
+    "A synthetic paragraph, for tests only."
+   ],
+   "contact": {},
+   "based_in": "Nowhere",
+   "approval": {
+    "release": 1,
+    "date": "2026-12-07",
+    "sha256": "7263864f5d27609d3dd8aa80ed8b87052abaf279382e2f9730cf5cea6aa0c478"
+   }
+  }
+ ],
+ "vocabulary": [
+  {
+   "key": "term:concept:zz-synthetic-concept",
+   "facet": "concept",
+   "id": "zz-synthetic-concept",
+   "label": "Synthetic concept",
+   "approval": {
+    "release": 1,
+    "date": "2026-12-07",
+    "sha256": "50df13d5e2b9130ff34316ae106da6912cd0275d78d46ec1bf0060d214b4f03e"
+   }
+  },
+  {
+   "key": "term:lifecycle:planned",
+   "facet": "lifecycle",
+   "id": "planned",
+   "label": "Planned",
+   "approval": {
+    "release": 1,
+    "date": "2026-12-07",
+    "sha256": "14e76dc2456b331b16bd5dbaf49667aa537ffcaf05d7591c5bd8e28b3db49425"
+   }
+  },
+  {
+   "key": "term:lifecycle:research",
+   "facet": "lifecycle",
+   "id": "research",
+   "label": "Research",
+   "approval": {
+    "release": 1,
+    "date": "2026-12-07",
+    "sha256": "2f6da94d4d6d3eeea556cb0876f751749c8abbc144f70bc3ecfa461996b036f2"
+   }
+  },
+  {
+   "key": "term:lifecycle:in-development",
+   "facet": "lifecycle",
+   "id": "in-development",
+   "label": "In development",
+   "approval": {
+    "release": 1,
+    "date": "2026-12-07",
+    "sha256": "ec42de129aee2cf7e4bc8cb4165efd122b19010899111a73842587339769f680"
+   }
+  },
+  {
+   "key": "term:lifecycle:live",
+   "facet": "lifecycle",
+   "id": "live",
+   "label": "Live",
+   "approval": {
+    "release": 1,
+    "date": "2026-12-07",
+    "sha256": "227262fc1c09dbebb65adba7b7591a532d5a3e73d880b9b753f8fe45ad766618"
+   }
+  },
+  {
+   "key": "term:lifecycle:published",
+   "facet": "lifecycle",
+   "id": "published",
+   "label": "Published",
+   "approval": {
+    "release": 1,
+    "date": "2026-12-07",
+    "sha256": "2104309f6bd9148b5d95b39163acdb7d89523ad381b727a00870bb34d0b64ceb"
+   }
+  },
+  {
+   "key": "term:lifecycle:maintained",
+   "facet": "lifecycle",
+   "id": "maintained",
+   "label": "Maintained",
+   "approval": {
+    "release": 1,
+    "date": "2026-12-07",
+    "sha256": "caa724ef6a4b4fa418a125ded06be48c13d3e66bccad0f293829d941aed10488"
+   }
+  },
+  {
+   "key": "term:lifecycle:paused",
+   "facet": "lifecycle",
+   "id": "paused",
+   "label": "Paused",
+   "approval": {
+    "release": 1,
+    "date": "2026-12-07",
+    "sha256": "c75d330a366ad08ea6b1e9c00f0ea08718f8786312b6215e683df045a6506e6e"
+   }
+  },
+  {
+   "key": "term:lifecycle:archived",
+   "facet": "lifecycle",
+   "id": "archived",
+   "label": "Archived",
+   "approval": {
+    "release": 1,
+    "date": "2026-12-07",
+    "sha256": "3f95e6cedc4d97be18cdc31708c315f07ed69baa85018c9a5e928acfbb56d126"
+   }
+  },
+  {
+   "key": "term:work_kind:software",
+   "facet": "work_kind",
+   "id": "software",
+   "label": "Software",
+   "approval": {
+    "release": 1,
+    "date": "2026-12-07",
+    "sha256": "009c8bca7ca3dd31ebf9a30934a6af7eead582d5cfcdccfb4e138df086010028"
+   }
+  },
+  {
+   "key": "term:work_kind:artwork",
+   "facet": "work_kind",
+   "id": "artwork",
+   "label": "Artwork",
+   "approval": {
+    "release": 1,
+    "date": "2026-12-07",
+    "sha256": "343ab4c45c6a31c412a186f0e0e2c9c7778e87a4591b5173532eff7bf70286b7"
+   }
+  },
+  {
+   "key": "term:work_kind:research",
+   "facet": "work_kind",
+   "id": "research",
+   "label": "Research",
+   "approval": {
+    "release": 1,
+    "date": "2026-12-07",
+    "sha256": "2f83620d1db4c77381d725825530b53540590f3ad3925fe6b8a2b91df0cf6570"
+   }
+  },
+  {
+   "key": "term:work_kind:paper",
+   "facet": "work_kind",
+   "id": "paper",
+   "label": "Paper",
+   "approval": {
+    "release": 1,
+    "date": "2026-12-07",
+    "sha256": "784d6979e64ae87661fb5b5fe68587223bf9df8dd7e2e0547a5e0b2e63c26103"
+   }
+  },
+  {
+   "key": "term:work_kind:essay",
+   "facet": "work_kind",
+   "id": "essay",
+   "label": "Essay",
+   "approval": {
+    "release": 1,
+    "date": "2026-12-07",
+    "sha256": "48fa614eea59913c6deaab4d37550c3786ad20843d3350e757641c125a71d376"
+   }
+  },
+  {
+   "key": "term:work_kind:specification",
+   "facet": "work_kind",
+   "id": "specification",
+   "label": "Specification",
+   "approval": {
+    "release": 1,
+    "date": "2026-12-07",
+    "sha256": "5624b3a72d933ab7b3b5f4bb0daf8354d5914476c123a0a1556c6123f2040237"
+   }
+  },
+  {
+   "key": "term:work_kind:dataset",
+   "facet": "work_kind",
+   "id": "dataset",
+   "label": "Dataset",
+   "approval": {
+    "release": 1,
+    "date": "2026-12-07",
+    "sha256": "9d0113e141b7b6385611764a998e5399031cdea342c25acea7ef9ff968993ab9"
+   }
+  },
+  {
+   "key": "term:work_kind:tool",
+   "facet": "work_kind",
+   "id": "tool",
+   "label": "Tool",
+   "approval": {
+    "release": 1,
+    "date": "2026-12-07",
+    "sha256": "d844b772b1d4d6a57a66fd4494443b75877f4c0130b3e35fdd13df6c64e9b731"
+   }
+  },
+  {
+   "key": "term:event_kind:started",
+   "facet": "event_kind",
+   "id": "started",
+   "label": "Started",
+   "approval": {
+    "release": 1,
+    "date": "2026-12-07",
+    "sha256": "e37eb5a32c3fa6f6da671754527e47929252e562397032fc7e4b3f7d87bc5251"
+   }
+  },
+  {
+   "key": "term:event_kind:released",
+   "facet": "event_kind",
+   "id": "released",
+   "label": "Released",
+   "approval": {
+    "release": 1,
+    "date": "2026-12-07",
+    "sha256": "74368c9a473e57830b922d48ae29052a33a6b0cb8722615625f2b3f18a909a3e"
+   }
+  },
+  {
+   "key": "term:event_kind:deployed",
+   "facet": "event_kind",
+   "id": "deployed",
+   "label": "Deployed",
+   "approval": {
+    "release": 1,
+    "date": "2026-12-07",
+    "sha256": "c65ca90d4ba14cc4d4f37432391353336086dc3ad307192f93a2e987e406d8fb"
+   }
+  },
+  {
+   "key": "term:event_kind:published",
+   "facet": "event_kind",
+   "id": "published",
+   "label": "Published",
+   "approval": {
+    "release": 1,
+    "date": "2026-12-07",
+    "sha256": "133085d6abeaeab24e3dce6b7a06df706dee48c6b525f6a847f1ec7239920249"
+   }
+  },
+  {
+   "key": "term:event_kind:milestone",
+   "facet": "event_kind",
+   "id": "milestone",
+   "label": "Milestone",
+   "approval": {
+    "release": 1,
+    "date": "2026-12-07",
+    "sha256": "88089cb68020eb71ce222ad82193e8581150b4be82dc759979a2beb1ad6b0629"
+   }
+  },
+  {
+   "key": "term:event_kind:version",
+   "facet": "event_kind",
+   "id": "version",
+   "label": "Version",
+   "approval": {
+    "release": 1,
+    "date": "2026-12-07",
+    "sha256": "d04b3e8baf225ffa0e29c6466c354773196359603e1d2a00f0d89c5e53e72bb0"
+   }
+  },
+  {
+   "key": "term:event_kind:reproduced",
+   "facet": "event_kind",
+   "id": "reproduced",
+   "label": "Reproduced",
+   "approval": {
+    "release": 1,
+    "date": "2026-12-07",
+    "sha256": "f071fa2de91f6930d9e63df41bb4a494dbe9016cf447b57b36de6c4b0337fe00"
+   }
+  },
+  {
+   "key": "term:event_kind:planned",
+   "facet": "event_kind",
+   "id": "planned",
+   "label": "Planned",
+   "approval": {
+    "release": 1,
+    "date": "2026-12-07",
+    "sha256": "d04f2fa8a1576dbf16081bcd48d61cfe94d5002359e8ef9858f9a222239afdfb"
+   }
+  },
+  {
+   "key": "term:evidence_kind:contract",
+   "facet": "evidence_kind",
+   "id": "contract",
+   "label": "Contract",
+   "approval": {
+    "release": 1,
+    "date": "2026-12-07",
+    "sha256": "8f73405df0f9a1c13d8ee7d8295712415f3b3ec599eb9e5717bc7bfd55ed2293"
+   }
+  },
+  {
+   "key": "term:evidence_kind:repository",
+   "facet": "evidence_kind",
+   "id": "repository",
+   "label": "Repository",
+   "approval": {
+    "release": 1,
+    "date": "2026-12-07",
+    "sha256": "9b28e090a28bf485bc8ebe3e13b7eb2801a5afae61fb18c5556014bdde841e69"
+   }
+  },
+  {
+   "key": "term:evidence_kind:release",
+   "facet": "evidence_kind",
+   "id": "release",
+   "label": "Release",
+   "approval": {
+    "release": 1,
+    "date": "2026-12-07",
+    "sha256": "ea3d7f2eeeef3ebc07d6cdb53f100674d761b14bc660bf0988faddf0072a63ed"
+   }
+  },
+  {
+   "key": "term:evidence_kind:paper",
+   "facet": "evidence_kind",
+   "id": "paper",
+   "label": "Paper",
+   "approval": {
+    "release": 1,
+    "date": "2026-12-07",
+    "sha256": "39a065c8414dba32b27a9fd0273f8e587f014b8ae9be9afac0ab0901f68c5f56"
+   }
+  },
+  {
+   "key": "term:evidence_kind:page",
+   "facet": "evidence_kind",
+   "id": "page",
+   "label": "Page",
+   "approval": {
+    "release": 1,
+    "date": "2026-12-07",
+    "sha256": "f074fd56b6b4b54a71c48bb131999870554dd156f9aa0f45bf33bcfd4b08d34e"
+   }
+  },
+  {
+   "key": "term:evidence_kind:dataset",
+   "facet": "evidence_kind",
+   "id": "dataset",
+   "label": "Dataset",
+   "approval": {
+    "release": 1,
+    "date": "2026-12-07",
+    "sha256": "b69d10adf03de34b7d3a7fc687b5b68c6e8407ad6cdf0e26829b8387b1a68a84"
+   }
+  },
+  {
+   "key": "term:evidence_kind:work",
+   "facet": "evidence_kind",
+   "id": "work",
+   "label": "Work",
+   "approval": {
+    "release": 1,
+    "date": "2026-12-07",
+    "sha256": "3ed5d0d23048dac4d53245ce0ae0a01a921e14e66bde4e2ff195f7f85fa9e55b"
+   }
+  },
+  {
+   "key": "term:relation:references",
+   "facet": "relation",
+   "id": "references",
+   "label": "References",
+   "approval": {
+    "release": 1,
+    "date": "2026-12-07",
+    "sha256": "2c4ccb965835a0382ff5242355eb35880d4ac529da405d2c0afd1a7277536504"
+   }
+  },
+  {
+   "key": "term:relation:extends",
+   "facet": "relation",
+   "id": "extends",
+   "label": "Extends",
+   "approval": {
+    "release": 1,
+    "date": "2026-12-07",
+    "sha256": "f71203d105966d86e971c2f3245bfb09d7e37ea53fe01f922a6b2c36e18e567e"
+   }
+  },
+  {
+   "key": "term:relation:implements",
+   "facet": "relation",
+   "id": "implements",
+   "label": "Implements",
+   "approval": {
+    "release": 1,
+    "date": "2026-12-07",
+    "sha256": "5a107fa0cd10fbae7d1a3dee0f5e6e70ed3b6e49a3fe096d0bd5cf18c4c8a5be"
+   }
+  },
+  {
+   "key": "term:relation:documents",
+   "facet": "relation",
+   "id": "documents",
+   "label": "Documents",
+   "approval": {
+    "release": 1,
+    "date": "2026-12-07",
+    "sha256": "7ab2dfc98d48d124656840aeb2dfe362510b7cede61f1ab15731621326b39d76"
+   }
+  },
+  {
+   "key": "term:relation:reproduces",
+   "facet": "relation",
+   "id": "reproduces",
+   "label": "Reproduces",
+   "approval": {
+    "release": 1,
+    "date": "2026-12-07",
+    "sha256": "b42c21b38dffed0d1e55371213817c7ab4ef2d5de1f3022af3dc8fa4765519dd"
+   }
+  },
+  {
+   "key": "term:check_method:executed",
+   "facet": "check_method",
+   "id": "executed",
+   "label": "Ran independently",
+   "approval": {
+    "release": 1,
+    "date": "2026-12-07",
+    "sha256": "f3dd699a9c58929e032c59931136f525e646409dd02fe1df270028aac20a8d80"
+   }
+  },
+  {
+   "key": "term:check_method:inspected",
+   "facet": "check_method",
+   "id": "inspected",
+   "label": "Source inspected",
+   "approval": {
+    "release": 1,
+    "date": "2026-12-07",
+    "sha256": "5e01277675eb982d4df6fe615a9f6dae0a13597177e698979f591d489c7bdc25"
+   }
+  },
+  {
+   "key": "term:check_method:reproduced",
+   "facet": "check_method",
+   "id": "reproduced",
+   "label": "Reproduced independently",
+   "approval": {
+    "release": 1,
+    "date": "2026-12-07",
+    "sha256": "df3f19e59027800f42f8905ad402db9a09663e1934e63b256d0a9811fb2f2b0f"
+   }
+  },
+  {
+   "key": "term:check_method:recorded",
+   "facet": "check_method",
+   "id": "recorded",
+   "label": "Dated record",
+   "approval": {
+    "release": 1,
+    "date": "2026-12-07",
+    "sha256": "78d246d71064512db5627620fc9564a6ef8d27b1035883c55b6eef232605b126"
+   }
+  },
+  {
+   "key": "term:check_method:documented",
+   "facet": "check_method",
+   "id": "documented",
+   "label": "Documented",
+   "approval": {
+    "release": 1,
+    "date": "2026-12-07",
+    "sha256": "bb2f522777230b7d41c6fef22295604e4faba5fea0edeb41f55cb219047fd238"
+   }
+  },
+  {
+   "key": "term:check_method:reported",
+   "facet": "check_method",
+   "id": "reported",
+   "label": "Reported by others",
+   "approval": {
+    "release": 1,
+    "date": "2026-12-07",
+    "sha256": "1f9a057d1e33c755152ee6f9ea3e10d54acc0f7369fc1e26924ca8be34d04dbc"
+   }
+  }
+ ],
+ "collections": [
+  {
+   "key": "collection:zz-synthetic-org",
+   "id": "zz-synthetic-org",
+   "name": "Synthetic Organisation",
+   "line": "An organisation that exists only in tests.",
+   "since": 2020,
+   "classes": {
+    "concept": [
+     "zz-synthetic-concept"
+    ]
+   },
+   "featured": [
+    "zz-synthetic-concept"
+   ],
+   "approval": {
+    "release": 1,
+    "date": "2026-12-07",
+    "sha256": "bfc719c978b9ca3deab867666009ac3eafe479919efda5f937f1dfd3db3aa7dc"
+   }
+  }
+ ],
+ "works": [
+  {
+   "key": "work:zz-synthetic-work",
+   "id": "zz-synthetic-work",
+   "kind": "software",
+   "lang": "en",
+   "collections": [
+    "zz-synthetic-org"
+   ],
+   "title": "Synthetic Work",
+   "classes": {
+    "concept": [
+     "zz-synthetic-concept"
+    ]
+   },
+   "featured": [
+    "zz-synthetic-concept"
+   ],
+   "links": [],
+   "summary": "A work that exists only in tests.",
+   "description": "Its description, also only in tests.",
+   "lifecycle": "research",
+   "approval": {
+    "release": 1,
+    "date": "2026-12-07",
+    "sha256": "da46db0f8fa861d186eb53ec1152ec5628a70ef0de96a9248f8f2cfdd7dc6260"
+   }
+  }
+ ],
+ "events": [
+  {
+   "key": "event:zz-synthetic-work-started",
+   "id": "zz-synthetic-work-started",
+   "date": "2026",
+   "precision": "year",
+   "kind": "started",
+   "text": "Started, in tests.",
+   "evidence": [],
+   "work": "zz-synthetic-work",
+   "attested_by": "owner",
+   "approval": {
+    "release": 1,
+    "date": "2026-12-07",
+    "sha256": "149cf4aad100c6425b738a64f5bf265619df864c6f9b718931ece37a545593e3"
+   }
+  }
+ ],
+ "relations": []
+}

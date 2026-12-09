@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+<title>Synthetic Person</title>
+<subtitle>A synthetic opening line, and a synthetic closing one.</subtitle>
+<id>https://demedpit.github.io/demarpitman-sha256-test/</id>
+<link rel="alternate" href="https://demedpit.github.io/demarpitman-sha256-test/"/>
+<link rel="self" href="https://demedpit.github.io/demarpitman-sha256-test/feed.xml"/>
+<updated>2026-12-07T00:00:00Z</updated>
+<author><name>Synthetic Person</name></author>
+<entry>
+<title>Synthetic Work: Started, in tests.</title>
+<id>https://demedpit.github.io/demarpitman-sha256-test/#e-zz-synthetic-work-started</id>
+<link rel="alternate" href="https://demedpit.github.io/demarpitman-sha256-test/w/zz-synthetic-work/"/>
+<updated>2026-01-01T00:00:00Z</updated>
+<category term="Synthetic Organisation"/>
+<content type="text">Started, in tests. (2026)</content>
+</entry>
+</feed>
