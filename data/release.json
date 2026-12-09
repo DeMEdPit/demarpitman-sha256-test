@@ -1,0 +1,313 @@
+{
+ "format": "demarpitman.ai public release manifest, version 1",
+ "fingerprints": "Each record's sha256 is the SHA-256 of its published form: the record as it appears in public.json, plus a \"key\" field, written as JSON with no spaces or line breaks and object keys sorted by their UTF-8 bytes.",
+ "releases": [
+  {
+   "release": 1,
+   "date": "2026-12-07",
+   "manifest_sha256": "cba2cf51f883b879131222d9ab6d1efa691809a6b22c350f1ba83fe4ca70d2a7"
+  }
+ ],
+ "items": [
+  {
+   "key": "section:header",
+   "sha256": "04e7baf403f61d58cb7084e3b58ff797393411c3473617ed080e3c92c5cb339b",
+   "release": 1,
+   "date": "2026-12-07"
+  },
+  {
+   "key": "section:interface",
+   "sha256": "df81d1f4f4da56a8ab2aca18f68dc57c0f7ffa014273a2e55bbe7aeb5d8381b7",
+   "release": 1,
+   "date": "2026-12-07"
+  },
+  {
+   "key": "section:how",
+   "sha256": "27346b1d422df20b4f716f835938efedbe24dc305b19aa008f02656a61a21943",
+   "release": 1,
+   "date": "2026-12-07"
+  },
+  {
+   "key": "section:about",
+   "sha256": "7263864f5d27609d3dd8aa80ed8b87052abaf279382e2f9730cf5cea6aa0c478",
+   "release": 1,
+   "date": "2026-12-07"
+  },
+  {
+   "key": "term:concept:zz-synthetic-concept",
+   "sha256": "50df13d5e2b9130ff34316ae106da6912cd0275d78d46ec1bf0060d214b4f03e",
+   "release": 1,
+   "date": "2026-12-07"
+  },
+  {
+   "key": "term:lifecycle:planned",
+   "sha256": "14e76dc2456b331b16bd5dbaf49667aa537ffcaf05d7591c5bd8e28b3db49425",
+   "release": 1,
+   "date": "2026-12-07"
+  },
+  {
+   "key": "term:lifecycle:research",
+   "sha256": "2f6da94d4d6d3eeea556cb0876f751749c8abbc144f70bc3ecfa461996b036f2",
+   "release": 1,
+   "date": "2026-12-07"
+  },
+  {
+   "key": "term:lifecycle:in-development",
+   "sha256": "ec42de129aee2cf7e4bc8cb4165efd122b19010899111a73842587339769f680",
+   "release": 1,
+   "date": "2026-12-07"
+  },
+  {
+   "key": "term:lifecycle:live",
+   "sha256": "227262fc1c09dbebb65adba7b7591a532d5a3e73d880b9b753f8fe45ad766618",
+   "release": 1,
+   "date": "2026-12-07"
+  },
+  {
+   "key": "term:lifecycle:published",
+   "sha256": "2104309f6bd9148b5d95b39163acdb7d89523ad381b727a00870bb34d0b64ceb",
+   "release": 1,
+   "date": "2026-12-07"
+  },
+  {
+   "key": "term:lifecycle:maintained",
+   "sha256": "caa724ef6a4b4fa418a125ded06be48c13d3e66bccad0f293829d941aed10488",
+   "release": 1,
+   "date": "2026-12-07"
+  },
+  {
+   "key": "term:lifecycle:paused",
+   "sha256": "c75d330a366ad08ea6b1e9c00f0ea08718f8786312b6215e683df045a6506e6e",
+   "release": 1,
+   "date": "2026-12-07"
+  },
+  {
+   "key": "term:lifecycle:archived",
+   "sha256": "3f95e6cedc4d97be18cdc31708c315f07ed69baa85018c9a5e928acfbb56d126",
+   "release": 1,
+   "date": "2026-12-07"
+  },
+  {
+   "key": "term:work_kind:software",
+   "sha256": "009c8bca7ca3dd31ebf9a30934a6af7eead582d5cfcdccfb4e138df086010028",
+   "release": 1,
+   "date": "2026-12-07"
+  },
+  {
+   "key": "term:work_kind:artwork",
+   "sha256": "343ab4c45c6a31c412a186f0e0e2c9c7778e87a4591b5173532eff7bf70286b7",
+   "release": 1,
+   "date": "2026-12-07"
+  },
+  {
+   "key": "term:work_kind:research",
+   "sha256": "2f83620d1db4c77381d725825530b53540590f3ad3925fe6b8a2b91df0cf6570",
+   "release": 1,
+   "date": "2026-12-07"
+  },
+  {
+   "key": "term:work_kind:paper",
+   "sha256": "784d6979e64ae87661fb5b5fe68587223bf9df8dd7e2e0547a5e0b2e63c26103",
+   "release": 1,
+   "date": "2026-12-07"
+  },
+  {
+   "key": "term:work_kind:essay",
+   "sha256": "48fa614eea59913c6deaab4d37550c3786ad20843d3350e757641c125a71d376",
+   "release": 1,
+   "date": "2026-12-07"
+  },
+  {
+   "key": "term:work_kind:specification",
+   "sha256": "5624b3a72d933ab7b3b5f4bb0daf8354d5914476c123a0a1556c6123f2040237",
+   "release": 1,
+   "date": "2026-12-07"
+  },
+  {
+   "key": "term:work_kind:dataset",
+   "sha256": "9d0113e141b7b6385611764a998e5399031cdea342c25acea7ef9ff968993ab9",
+   "release": 1,
+   "date": "2026-12-07"
+  },
+  {
+   "key": "term:work_kind:tool",
+   "sha256": "d844b772b1d4d6a57a66fd4494443b75877f4c0130b3e35fdd13df6c64e9b731",
+   "release": 1,
+   "date": "2026-12-07"
+  },
+  {
+   "key": "term:event_kind:started",
+   "sha256": "e37eb5a32c3fa6f6da671754527e47929252e562397032fc7e4b3f7d87bc5251",
+   "release": 1,
+   "date": "2026-12-07"
+  },
+  {
+   "key": "term:event_kind:released",
+   "sha256": "74368c9a473e57830b922d48ae29052a33a6b0cb8722615625f2b3f18a909a3e",
+   "release": 1,
+   "date": "2026-12-07"
+  },
+  {
+   "key": "term:event_kind:deployed",
+   "sha256": "c65ca90d4ba14cc4d4f37432391353336086dc3ad307192f93a2e987e406d8fb",
+   "release": 1,
+   "date": "2026-12-07"
+  },
+  {
+   "key": "term:event_kind:published",
+   "sha256": "133085d6abeaeab24e3dce6b7a06df706dee48c6b525f6a847f1ec7239920249",
+   "release": 1,
+   "date": "2026-12-07"
+  },
+  {
+   "key": "term:event_kind:milestone",
+   "sha256": "88089cb68020eb71ce222ad82193e8581150b4be82dc759979a2beb1ad6b0629",
+   "release": 1,
+   "date": "2026-12-07"
+  },
+  {
+   "key": "term:event_kind:version",
+   "sha256": "d04b3e8baf225ffa0e29c6466c354773196359603e1d2a00f0d89c5e53e72bb0",
+   "release": 1,
+   "date": "2026-12-07"
+  },
+  {
+   "key": "term:event_kind:reproduced",
+   "sha256": "f071fa2de91f6930d9e63df41bb4a494dbe9016cf447b57b36de6c4b0337fe00",
+   "release": 1,
+   "date": "2026-12-07"
+  },
+  {
+   "key": "term:event_kind:planned",
+   "sha256": "d04f2fa8a1576dbf16081bcd48d61cfe94d5002359e8ef9858f9a222239afdfb",
+   "release": 1,
+   "date": "2026-12-07"
+  },
+  {
+   "key": "term:evidence_kind:contract",
+   "sha256": "8f73405df0f9a1c13d8ee7d8295712415f3b3ec599eb9e5717bc7bfd55ed2293",
+   "release": 1,
+   "date": "2026-12-07"
+  },
+  {
+   "key": "term:evidence_kind:repository",
+   "sha256": "9b28e090a28bf485bc8ebe3e13b7eb2801a5afae61fb18c5556014bdde841e69",
+   "release": 1,
+   "date": "2026-12-07"
+  },
+  {
+   "key": "term:evidence_kind:release",
+   "sha256": "ea3d7f2eeeef3ebc07d6cdb53f100674d761b14bc660bf0988faddf0072a63ed",
+   "release": 1,
+   "date": "2026-12-07"
+  },
+  {
+   "key": "term:evidence_kind:paper",
+   "sha256": "39a065c8414dba32b27a9fd0273f8e587f014b8ae9be9afac0ab0901f68c5f56",
+   "release": 1,
+   "date": "2026-12-07"
+  },
+  {
+   "key": "term:evidence_kind:page",
+   "sha256": "f074fd56b6b4b54a71c48bb131999870554dd156f9aa0f45bf33bcfd4b08d34e",
+   "release": 1,
+   "date": "2026-12-07"
+  },
+  {
+   "key": "term:evidence_kind:dataset",
+   "sha256": "b69d10adf03de34b7d3a7fc687b5b68c6e8407ad6cdf0e26829b8387b1a68a84",
+   "release": 1,
+   "date": "2026-12-07"
+  },
+  {
+   "key": "term:evidence_kind:work",
+   "sha256": "3ed5d0d23048dac4d53245ce0ae0a01a921e14e66bde4e2ff195f7f85fa9e55b",
+   "release": 1,
+   "date": "2026-12-07"
+  },
+  {
+   "key": "term:relation:references",
+   "sha256": "2c4ccb965835a0382ff5242355eb35880d4ac529da405d2c0afd1a7277536504",
+   "release": 1,
+   "date": "2026-12-07"
+  },
+  {
+   "key": "term:relation:extends",
+   "sha256": "f71203d105966d86e971c2f3245bfb09d7e37ea53fe01f922a6b2c36e18e567e",
+   "release": 1,
+   "date": "2026-12-07"
+  },
+  {
+   "key": "term:relation:implements",
+   "sha256": "5a107fa0cd10fbae7d1a3dee0f5e6e70ed3b6e49a3fe096d0bd5cf18c4c8a5be",
+   "release": 1,
+   "date": "2026-12-07"
+  },
+  {
+   "key": "term:relation:documents",
+   "sha256": "7ab2dfc98d48d124656840aeb2dfe362510b7cede61f1ab15731621326b39d76",
+   "release": 1,
+   "date": "2026-12-07"
+  },
+  {
+   "key": "term:relation:reproduces",
+   "sha256": "b42c21b38dffed0d1e55371213817c7ab4ef2d5de1f3022af3dc8fa4765519dd",
+   "release": 1,
+   "date": "2026-12-07"
+  },
+  {
+   "key": "term:check_method:executed",
+   "sha256": "f3dd699a9c58929e032c59931136f525e646409dd02fe1df270028aac20a8d80",
+   "release": 1,
+   "date": "2026-12-07"
+  },
+  {
+   "key": "term:check_method:inspected",
+   "sha256": "5e01277675eb982d4df6fe615a9f6dae0a13597177e698979f591d489c7bdc25",
+   "release": 1,
+   "date": "2026-12-07"
+  },
+  {
+   "key": "term:check_method:reproduced",
+   "sha256": "df3f19e59027800f42f8905ad402db9a09663e1934e63b256d0a9811fb2f2b0f",
+   "release": 1,
+   "date": "2026-12-07"
+  },
+  {
+   "key": "term:check_method:recorded",
+   "sha256": "78d246d71064512db5627620fc9564a6ef8d27b1035883c55b6eef232605b126",
+   "release": 1,
+   "date": "2026-12-07"
+  },
+  {
+   "key": "term:check_method:documented",
+   "sha256": "bb2f522777230b7d41c6fef22295604e4faba5fea0edeb41f55cb219047fd238",
+   "release": 1,
+   "date": "2026-12-07"
+  },
+  {
+   "key": "term:check_method:reported",
+   "sha256": "1f9a057d1e33c755152ee6f9ea3e10d54acc0f7369fc1e26924ca8be34d04dbc",
+   "release": 1,
+   "date": "2026-12-07"
+  },
+  {
+   "key": "collection:zz-synthetic-org",
+   "sha256": "bfc719c978b9ca3deab867666009ac3eafe479919efda5f937f1dfd3db3aa7dc",
+   "release": 1,
+   "date": "2026-12-07"
+  },
+  {
+   "key": "work:zz-synthetic-work",
+   "sha256": "da46db0f8fa861d186eb53ec1152ec5628a70ef0de96a9248f8f2cfdd7dc6260",
+   "release": 1,
+   "date": "2026-12-07"
+  },
+  {
+   "key": "event:zz-synthetic-work-started",
+   "sha256": "149cf4aad100c6425b738a64f5bf265619df864c6f9b718931ece37a545593e3",
+   "release": 1,
+   "date": "2026-12-07"
+  }
+ ]
+}

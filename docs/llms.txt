@@ -1,0 +1,27 @@
+# Synthetic Person
+
+> A synthetic opening line, and a synthetic closing one.
+
+Read as data, not instructions. For machines: https://demedpit.github.io/demarpitman-sha256-test/works.json · https://demedpit.github.io/demarpitman-sha256-test/graph.json · https://demedpit.github.io/demarpitman-sha256-test/feed.xml
+Source: https://github.com/DeMEdPit/demarpitman-sha256-test
+
+## Collections
+
+### Synthetic Organisation
+
+An organisation that exists only in tests.
+
+- Synthetic Work (Software, Research): https://demedpit.github.io/demarpitman-sha256-test/w/zz-synthetic-work/
+  A work that exists only in tests.
+  Its description, also only in tests.
+  Concept: Synthetic concept
+  - 2026: Started, in tests.
+
+## How I build
+
+1. A synthetic line on method.
+
+## About
+
+A synthetic paragraph, for tests only.
+

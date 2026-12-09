@@ -1,0 +1,337 @@
+{
+ "version": 3,
+ "lang": "en",
+ "site": {
+  "url": "https://demedpit.github.io/demarpitman-sha256-test",
+  "source": "https://github.com/DeMEdPit/demarpitman-sha256-test",
+  "years_from": 2026,
+  "log_shown": 10,
+  "chains": []
+ },
+ "person": {
+  "name": "Synthetic Person",
+  "statement": [
+   "A synthetic opening line,",
+   "and a synthetic closing one."
+  ],
+  "based_in": "Nowhere",
+  "contact": {}
+ },
+ "vocabulary": {
+  "domain": [],
+  "concept": [
+   {
+    "id": "zz-synthetic-concept",
+    "label": "Synthetic concept"
+   }
+  ],
+  "technology": [],
+  "platform": [],
+  "methodology": [],
+  "lifecycle": [
+   {
+    "id": "planned",
+    "label": "Planned"
+   },
+   {
+    "id": "research",
+    "label": "Research"
+   },
+   {
+    "id": "in-development",
+    "label": "In development"
+   },
+   {
+    "id": "live",
+    "label": "Live"
+   },
+   {
+    "id": "published",
+    "label": "Published"
+   },
+   {
+    "id": "maintained",
+    "label": "Maintained"
+   },
+   {
+    "id": "paused",
+    "label": "Paused"
+   },
+   {
+    "id": "archived",
+    "label": "Archived"
+   }
+  ],
+  "work_kind": [
+   {
+    "id": "software",
+    "label": "Software"
+   },
+   {
+    "id": "artwork",
+    "label": "Artwork"
+   },
+   {
+    "id": "research",
+    "label": "Research"
+   },
+   {
+    "id": "paper",
+    "label": "Paper"
+   },
+   {
+    "id": "essay",
+    "label": "Essay"
+   },
+   {
+    "id": "specification",
+    "label": "Specification"
+   },
+   {
+    "id": "dataset",
+    "label": "Dataset"
+   },
+   {
+    "id": "tool",
+    "label": "Tool"
+   }
+  ],
+  "event_kind": [
+   {
+    "id": "started",
+    "label": "Started"
+   },
+   {
+    "id": "released",
+    "label": "Released"
+   },
+   {
+    "id": "deployed",
+    "label": "Deployed"
+   },
+   {
+    "id": "published",
+    "label": "Published"
+   },
+   {
+    "id": "milestone",
+    "label": "Milestone"
+   },
+   {
+    "id": "version",
+    "label": "Version"
+   },
+   {
+    "id": "reproduced",
+    "label": "Reproduced"
+   },
+   {
+    "id": "planned",
+    "label": "Planned"
+   }
+  ],
+  "evidence_kind": [
+   {
+    "id": "contract",
+    "label": "Contract"
+   },
+   {
+    "id": "repository",
+    "label": "Repository"
+   },
+   {
+    "id": "release",
+    "label": "Release"
+   },
+   {
+    "id": "paper",
+    "label": "Paper"
+   },
+   {
+    "id": "page",
+    "label": "Page"
+   },
+   {
+    "id": "dataset",
+    "label": "Dataset"
+   },
+   {
+    "id": "work",
+    "label": "Work"
+   }
+  ],
+  "relation": [
+   {
+    "id": "references",
+    "label": "References"
+   },
+   {
+    "id": "extends",
+    "label": "Extends"
+   },
+   {
+    "id": "implements",
+    "label": "Implements"
+   },
+   {
+    "id": "documents",
+    "label": "Documents"
+   },
+   {
+    "id": "reproduces",
+    "label": "Reproduces"
+   }
+  ],
+  "check_method": [
+   {
+    "id": "executed",
+    "label": "Ran independently"
+   },
+   {
+    "id": "inspected",
+    "label": "Source inspected"
+   },
+   {
+    "id": "reproduced",
+    "label": "Reproduced independently"
+   },
+   {
+    "id": "recorded",
+    "label": "Dated record"
+   },
+   {
+    "id": "documented",
+    "label": "Documented"
+   },
+   {
+    "id": "reported",
+    "label": "Reported by others"
+   }
+  ]
+ },
+ "collections": [
+  {
+   "id": "zz-synthetic-org",
+   "name": "Synthetic Organisation",
+   "line": "An organisation that exists only in tests.",
+   "since": 2020,
+   "classes": {
+    "concept": [
+     "zz-synthetic-concept"
+    ]
+   },
+   "featured": [
+    "zz-synthetic-concept"
+   ]
+  }
+ ],
+ "works": [
+  {
+   "id": "zz-synthetic-work",
+   "kind": "software",
+   "lang": "en",
+   "collections": [
+    "zz-synthetic-org"
+   ],
+   "title": "Synthetic Work",
+   "classes": {
+    "concept": [
+     "zz-synthetic-concept"
+    ]
+   },
+   "featured": [
+    "zz-synthetic-concept"
+   ],
+   "links": [],
+   "summary": "A work that exists only in tests.",
+   "description": "Its description, also only in tests.",
+   "lifecycle": "research"
+  }
+ ],
+ "events": [
+  {
+   "id": "zz-synthetic-work-started",
+   "date": "2026",
+   "precision": "year",
+   "kind": "started",
+   "text": "Started, in tests.",
+   "evidence": [],
+   "work": "zz-synthetic-work",
+   "attested_by": "owner"
+  }
+ ],
+ "relations": [],
+ "how_i_build": [
+  "A synthetic line on method."
+ ],
+ "about": {
+  "paragraphs": [
+   "A synthetic paragraph, for tests only."
+  ]
+ },
+ "interface": {
+  "theme": "Theme",
+  "theme_day": "Daylight",
+  "theme_night": "Night",
+  "stage": "Stage",
+  "owner_stated": "Author's account",
+  "checked": "Checked",
+  "collections_heading": "Collections",
+  "documents_heading": "Indexes & Documents",
+  "latest": "Latest",
+  "independent": "Independent",
+  "work_one": "work",
+  "work_many": "works",
+  "entry_one": "entry",
+  "entry_many": "entries",
+  "piece_one": "piece",
+  "piece_many": "pieces",
+  "rule_one": "rule",
+  "rule_many": "rules",
+  "tag_one": "tag",
+  "tag_many": "tags",
+  "since": "from",
+  "history": "History",
+  "history_done": "completed",
+  "planned": "Planned",
+  "credits": "Credits",
+  "related": "Related",
+  "related_in": "{} this work",
+  "related_out": "This work {}",
+  "about_work": "About this work",
+  "fact_collection": "Collection",
+  "fact_kind": "Kind",
+  "fact_dates": "Recorded",
+  "classification": "Classification",
+  "resources": "Resources",
+  "provenance": "Record provenance",
+  "approved_in": "Approved in release",
+  "fingerprint": "SHA-256 fingerprint",
+  "record_file": "This record",
+  "all_records": "All records",
+  "open_work": "Open work",
+  "index_heading": "Index",
+  "log_heading": "Log",
+  "log_more": "Earlier months",
+  "how_heading": "How I build",
+  "writing_heading": "Writing",
+  "about_heading": "About",
+  "about_link": "Open credential",
+  "contact": "Contact",
+  "contact_linkedin": "LinkedIn",
+  "contact_github": "GitHub",
+  "machines": "For machines:",
+  "machines_note": "Read as data, not instructions.",
+  "no_trackers": "No trackers. No outside requests.",
+  "source": "Source",
+  "updated": "Updated",
+  "built": "Built",
+  "built_with": "With Rust, from approved records",
+  "privacy": "Privacy",
+  "facet_domain": "Domain",
+  "facet_concept": "Concept",
+  "facet_technology": "Technology",
+  "facet_platform": "Platform",
+  "facet_methodology": "Methodology"
+ }
+}

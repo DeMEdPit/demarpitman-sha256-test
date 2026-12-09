@@ -1,0 +1,39 @@
+{
+ "format": "demarpitman.ai graph.json, version 1",
+ "note": "Edges with explicit: false come from shared classification only. They do not claim that two works depend on, cause, or verify each other. Only typed relationships between works are explicit.",
+ "nodes": [
+  {
+   "id": "collection:zz-synthetic-org",
+   "type": "collection",
+   "label": "Synthetic Organisation"
+  },
+  {
+   "id": "work:zz-synthetic-work",
+   "type": "work",
+   "kind": "software",
+   "label": "Synthetic Work",
+   "url": "https://demedpit.github.io/demarpitman-sha256-test/w/zz-synthetic-work/"
+  },
+  {
+   "id": "term:zz-synthetic-concept",
+   "type": "term",
+   "facet": "concept",
+   "label": "Synthetic concept",
+   "url": "https://demedpit.github.io/demarpitman-sha256-test/t/zz-synthetic-concept/"
+  }
+ ],
+ "edges": [
+  {
+   "source": "work:zz-synthetic-work",
+   "target": "collection:zz-synthetic-org",
+   "type": "member-of",
+   "explicit": true
+  },
+  {
+   "source": "work:zz-synthetic-work",
+   "target": "term:zz-synthetic-concept",
+   "type": "classified-as",
+   "explicit": false
+  }
+ ]
+}
